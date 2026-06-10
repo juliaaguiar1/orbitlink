@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="OrbitLink: rede social espacial que conecta humanos em órbita e comunidades na Terra." />
+  <meta name="theme-color" content="#050816" />
+  <title>OrbitLink | Onde a órbita encontra a Terra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="topo">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a href="#home" class="brand" aria-label="OrbitLink - início">
+        <span class="brand-orbit" aria-hidden="true"></span>
+        <span>OrbitLink</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="menu" id="menu">
+        <li><a href="#feed">Feed Orbital</a></li>
+        <li><a href="#mapa">Mapa Orbital</a></li>
+        <li><a href="#perfis">Perfis</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#missoes">Missões</a></li>
+        <li><a href="#impacto">Impacto</a></li>
+        <li><a href="#ods">ODS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section reveal" id="home" aria-labelledby="hero-title">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Global Solution • Indústria Espacial</p>
+        <h1 id="hero-title">Conectando humanos em órbita e comunidades na Terra</h1>
+        <p class="hero-text">
+          Uma rede social espacial para astronautas, cientistas e terráqueos compartilharem experiências,
+          localização orbital, fotos da Terra e descobertas com impacto real no planeta.
+        </p>
+        <div class="hero-actions">
+          <a href="#feed" class="btn btn-primary">Explorar Feed</a>
+          <a href="#mapa" class="btn btn-secondary">Ver Mapa Orbital</a>
+        </div>
+
+        <div class="hero-stats dashboard" aria-label="Indicadores dinâmicos simulados da plataforma">
+          <article>
+            <strong data-counter data-target="126">0</strong>
+            <span>posts orbitais</span>
+          </article>
+          <article>
+            <strong data-counter data-target="24">0</strong>
+            <span>perfis ativos</span>
+          </article>
+          <article>
+            <strong data-counter data-target="8">0</strong>
+            <span>missões ativas</span>
+          </article>
+          <article>
+            <strong data-counter data-target="13">0</strong>
+            <span>alertas ambientais</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Visualização conceitual de satélite orbitando a Terra">
+        <div class="planet">
+          <div class="continent c1"></div>
+          <div class="continent c2"></div>
+          <div class="continent c3"></div>
+        </div>
+        <div class="orbit orbit-one">
+          <span class="satellite">🛰️</span>
+        </div>
+        <div class="orbit orbit-two">
+          <span class="satellite second">🚀</span>
+        </div>
+        <div class="floating-card card-iss">
+          <span>ISS</span>
+          <strong>Altitude 408 km</strong>
+        </div>
+        <div class="floating-card card-lunar">
+          <span>Base Lunar</span>
+          <strong>Canal ativo</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-grid reveal" id="feed" aria-labelledby="feed-title">
+      <div class="section-heading">
+        <p class="eyebrow">Feed Orbital</p>
+        <h2 id="feed-title">Publicações vindas da órbita</h2>
+        <p>Cards com fotos, astronautas, missão, localização, curtidas, comentários e compartilhamentos simulados.</p>
+      </div>
+
+      <div class="feed-layout">
+        <div class="post-composer glass-card" aria-label="Criar publicação simulada">
+          <div class="avatar">JL</div>
+          <div>
+            <strong>Compartilhe uma descoberta</strong>
+            <p>Dados fictícios para demonstrar a experiência da rede social espacial.</p>
+          </div>
+          <button class="btn btn-small" id="simulatePostBtn">Simular post</button>
+        </div>
+
+        <div class="feed-tools glass-card" aria-label="Ferramentas do feed">
+          <label class="search-box">
+            <span>Buscar no feed</span>
+            <input id="postSearch" type="search" placeholder="Buscar astronauta, missão ou tema..." autocomplete="off" />
+          </label>
+
+          <div class="filter-group" role="group" aria-label="Filtrar publicações por missão">
+            <button class="chip active" data-filter="todos">Todas</button>
+            <button class="chip" data-filter="ISS">ISS</button>
+            <button class="chip" data-filter="Artemis">Artemis</button>
+            <button class="chip" data-filter="Aurora-7">Aurora-7</button>
+            <button class="chip" data-filter="Ambiental">Ambiental</button>
+          </div>
+        </div>
+
+        <p class="results-info" id="postResultsInfo" aria-live="polite"></p>
+        <div class="posts" id="postsContainer" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="mapa" aria-labelledby="map-title">
+      <div class="section-heading">
+        <p class="eyebrow">Mapa Orbital</p>
+        <h2 id="map-title">Localização simulada em órbita e na Terra</h2>
+        <p>Um painel visual mostra pontos ativos como ISS, Base Lunar Artemis e Satélite Aurora-7.</p>
+      </div>
+
+      <div class="map-panel glass-card">
+        <div class="orbital-map" role="img" aria-label="Mapa orbital com pontos simulados de missões espaciais">
+          <span class="map-point iss" data-label="ISS • 408 km"></span>
+          <span class="map-point artemis" data-label="Base Lunar Artemis"></span>
+          <span class="map-point aurora" data-label="Satélite Aurora-7"></span>
+          <span class="map-point amazon" data-label="Alerta Amazônia • ODS 13"></span>
+          <div class="map-earth">🌎</div>
+          <div class="map-ring ring-a"></div>
+          <div class="map-ring ring-b"></div>
+        </div>
+
+        <aside class="map-sidebar">
+          <h3>Rastreamento ativo</h3>
+          <ul id="trackingList"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section reveal" id="perfis" aria-labelledby="profiles-title">
+      <div class="section-heading">
+        <p class="eyebrow">Perfis</p>
+        <h2 id="profiles-title">Astronautas e especialistas da comunidade</h2>
+        <p>Perfis fictícios com missão, país, especialidade, conquistas e publicações.</p>
+      </div>
+
+      <div class="profile-tools glass-card">
+        <label class="search-box">
+          <span>Buscar perfis</span>
+          <input id="profileSearch" type="search" placeholder="Buscar por nome, missão, país ou especialidade..." autocomplete="off" />
+        </label>
+      </div>
+
+      <p class="results-info" id="profileResultsInfo" aria-live="polite"></p>
+      <div class="cards-grid" id="profilesContainer"></div>
+    </section>
+
+    <section class="section reveal" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">Galeria da Terra</p>
+        <h2 id="gallery-title">Imagens e registros do planeta</h2>
+        <p>Fotos simuladas com legendas sobre clima, oceanos, cidades, vegetação e uso de dados satelitais.</p>
+      </div>
+      <div class="gallery-grid" id="galleryContainer"></div>
+    </section>
+
+    <section class="section reveal" id="missoes" aria-labelledby="missions-title">
+      <div class="section-heading">
+        <p class="eyebrow">Explorador de Missões</p>
+        <h2 id="missions-title">Linha do tempo de descobertas</h2>
+        <p>Eventos e registros que ajudam o usuário a acompanhar a evolução das missões.</p>
+      </div>
+      <div class="timeline" id="timelineContainer"></div>
+    </section>
+
+    <section class="section impact-section reveal" id="impacto" aria-labelledby="impact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Impacto na Terra</p>
+        <h2 id="impact-title">Do espaço para comunidades reais</h2>
+        <p>
+          A lógica da OrbitLink pode virar uma rede de monitoramento ambiental, turismo de experiência,
+          jornalismo cidadão e conexão de regiões remotas.
+        </p>
+      </div>
+
+      <div class="impact-grid">
+        <article class="glass-card impact-card">
+          <span class="icon">🌱</span>
+          <h3>Monitoramento ambiental</h3>
+          <p>Comunidades podem registrar fotos, localização e relatos de queimadas, enchentes, desmatamento e mudanças climáticas.</p>
+        </article>
+        <article class="glass-card impact-card">
+          <span class="icon">🧭</span>
+          <h3>Turismo de experiência</h3>
+          <p>Viajantes podem documentar rotas, paisagens e histórias locais com geolocalização e contexto cultural.</p>
+        </article>
+        <article class="glass-card impact-card">
+          <span class="icon">📡</span>
+          <h3>Comunidades remotas</h3>
+          <p>Com conectividade via satélite, regiões isoladas podem compartilhar necessidades, alertas e soluções locais.</p>
+        </article>
+        <article class="glass-card impact-card">
+          <span class="icon">📰</span>
+          <h3>Jornalismo cidadão</h3>
+          <p>Moradores podem publicar relatos geolocalizados sobre eventos importantes, gerando informação colaborativa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section ods-section reveal" id="ods" aria-labelledby="ods-title">
+      <div class="section-heading">
+        <p class="eyebrow">Sobre / ODS</p>
+        <h2 id="ods-title">Tecnologia espacial com impacto social</h2>
+        <p>
+          A OrbitLink se conecta aos Objetivos de Desenvolvimento Sustentável da ONU por unir inovação,
+          infraestrutura, ação climática e comunidades sustentáveis.
+        </p>
+      </div>
+
+      <div class="ods-grid">
+        <article class="ods-card">
+          <strong>ODS 9</strong>
+          <h3>Indústria, inovação e infraestrutura</h3>
+          <p>Plataforma baseada em conectividade, dados espaciais simulados e infraestrutura digital.</p>
+        </article>
+        <article class="ods-card">
+          <strong>ODS 13</strong>
+          <h3>Ação contra a mudança global do clima</h3>
+          <p>Uso de registros e alertas ambientais para apoiar conscientização e resposta climática.</p>
+        </article>
+        <article class="ods-card">
+          <strong>ODS 11</strong>
+          <h3>Cidades e comunidades sustentáveis</h3>
+          <p>Adaptação para comunidades locais, áreas remotas e monitoramento colaborativo.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>OrbitLink</strong>
+      <p>Onde a órbita encontra a Terra.</p>
+    </div>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
